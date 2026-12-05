@@ -1,7 +1,7 @@
 {
   "comment": "Plugins in their own repositories that this release offers (INSTALL_PLUGIN, HelixScreen Settings > Plugins) and is tested with (tools/test_plugin_repos.sh). components: Moonraker components that must load (test only). commit: every plugin is pinned (40 hex; plugin API 1.17 for Kiln's own); community plugins (not Kiln's own repositories) also need author (tools/test_plugin_catalog.py, docs/plugins.md). os_line and serial: printers fetch a newer signed copy for their os_line without an OS update (UPDATE_PLUGIN_CATALOG, tools/catalog_publish.py, docs/plugins.md \"Plugin list updates\").",
   "os_line": "1.2",
-  "serial": 2026120500,
+  "serial": 2026120501,
   "plugins": [
     {
       "name": "notify",
@@ -89,7 +89,7 @@
       "title": "Power relay (mains relay on J19)",
       "description": "Keeps a mains power relay (for example BTT Relay V1.2) on through a reboot: drives its input from a free pin on header J19 a few seconds into every start, and lets the relay cut mains after a power-off from the touch screen, Fluidd or Mainsail. Pin and level in its settings; runs root scripts to drive the pin",
       "url": "https://github.com/djvalic/kiln-power-relay.git",
-      "commit": "92ac0af05ee9f9e7a7fa4d1e53abdb962c5ffb86",
+      "commit": "1f200cd436a593e0cdf715d8b5bb80713e178705",
       "requires_os": "1.16",
       "components": []
     },
@@ -109,7 +109,7 @@
       "title": "AFC (Armored Turtle)",
       "description": "AFC-Klipper-Add-On with the AD5X IFS as an AFC unit: Kiln does the loads, unloads and swaps (needs the AD5X IFS, or an AFC unit through AFC_FF)",
       "url": "https://github.com/DIEHARDave/afc-kiln.git",
-      "commit": "8788c142eb967cccf82595d14f10912163fce347",
+      "commit": "5232ed8e45c728f9ad6f23cec07ac863a2645500",
       "follow": "tags",
       "author": "DIEHARDave",
       "requires_os": "1.7",
@@ -121,7 +121,7 @@
       "description": "Scan a spool's NFC/RFID tag, pick the IFS slot, and its material, colour and Spoolman spool are set (needs a USB NFC reader: ACR1552U, ACR122U or another PC/SC reader, or a PN532; RC522 and PN5180 through a USB bridge). Formerly FF_NFC and LaneTag NFC",
       "url": "https://github.com/DIEHARDave/lanetag-klipper.git",
       "old_urls": ["https://github.com/DIEHARDave/FF_NFC.git", "https://github.com/DIEHARDave/lanetag-nfc.git"],
-      "commit": "d4da3f693e6b1c16b21076d2d6f573164d36aabe",
+      "commit": "d3a9e81c4bc04ca755df42551a3c9a91be7d10b7",
       "follow": "tags",
       "author": "DIEHARDave",
       "requires_os": "1.6",
@@ -132,7 +132,7 @@
       "title": "pushraker notifications",
       "description": "Push notifications (ntfy, Pushover, Telegram, Discord, e-mail ... with snapshots), Discord status cards and update notices; settings page on port 82. Replaces the notify plugin",
       "url": "https://github.com/DIEHARDave/diehard-pushraker.git",
-      "commit": "1ce04ae568fc668d48ba3435e0da475a1f5615bb",
+      "commit": "6c2e75f8544c1cbfbcb69c1543a4cdbf07b26fee",
       "follow": "tags",
       "author": "DIEHARDave (pushraker by noon92)",
       "requires_os": "1.6",
