@@ -1,7 +1,7 @@
 {
   "comment": "Plugins in their own repositories that this release offers (INSTALL_PLUGIN, HelixScreen Settings > Plugins) and is tested with (tools/test_plugin_repos.sh). components: Moonraker components that must load (test only). commit: every plugin is pinned (40 hex; plugin API 1.17 for Kiln's own); community plugins (not Kiln's own repositories) also need author (tools/test_plugin_catalog.py, docs/plugins.md). os_line and serial: printers fetch a newer signed copy for their os_line without an OS update (UPDATE_PLUGIN_CATALOG, tools/catalog_publish.py, docs/plugins.md \"Plugin list updates\").",
   "os_line": "1.2",
-  "serial": 2026120701,
+  "serial": 2026120702,
   "plugins": [
     {
       "name": "notify",
@@ -117,14 +117,28 @@
     },
     {
       "name": "ff_nfc",
-      "title": "NFC filament tags (LaneTag for Klipper)",
-      "description": "Scan a spool's NFC/RFID tag, pick the IFS slot, and its material, colour and Spoolman spool are set (needs a USB NFC reader: ACR1552U, ACR122U or another PC/SC reader, or a PN532; RC522 and PN5180 through a USB bridge). Formerly FF_NFC and LaneTag NFC",
+      "title": "NFC filament tags (LaneTag, old name ff_nfc)",
+      "description": "LaneTag for Klipper under its old name: an install named ff_nfc updates here, then moves itself to lanetag_klipper. Not for new installs: take NFC filament tags (LaneTag for Klipper)",
       "url": "https://github.com/DIEHARDave/lanetag-klipper.git",
       "old_urls": ["https://github.com/DIEHARDave/FF_NFC.git", "https://github.com/DIEHARDave/lanetag-nfc.git"],
-      "commit": "e3707346dcaa353ace3ab0637d243af3c9e3d0fc",
+      "commit": "c381395817af0aed223b3252b84ee99bc7c4f973",
       "follow": "tags",
       "author": "DIEHARDave",
       "requires_os": "1.6",
+      "name_optional": true,
+      "components": []
+    },
+    {
+      "name": "lanetag_klipper",
+      "title": "NFC filament tags (LaneTag for Klipper)",
+      "description": "Scan a spool's NFC/RFID tag, pick the IFS slot, and its material, colour and Spoolman spool are set (needs a USB NFC reader: ACR1552U, ACR122U or another PC/SC reader, or a PN532; RC522 and PN5180 through a USB bridge). Formerly FF_NFC and LaneTag NFC; installed as ff_nfc already: update that one, it becomes this",
+      "url": "https://github.com/DIEHARDave/lanetag-klipper.git",
+      "old_urls": ["https://github.com/DIEHARDave/FF_NFC.git", "https://github.com/DIEHARDave/lanetag-nfc.git"],
+      "commit": "c381395817af0aed223b3252b84ee99bc7c4f973",
+      "follow": "tags",
+      "author": "DIEHARDave",
+      "requires_os": "1.6",
+      "name_optional": true,
       "components": []
     },
     {
