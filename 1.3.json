@@ -1,7 +1,7 @@
 {
   "comment": "Plugins in their own repositories that this release offers (INSTALL_PLUGIN, HelixScreen Settings > Plugins) and is tested with (tools/test_plugin_repos.sh). components: Moonraker components that must load (test only). commit: every plugin is pinned (40 hex; plugin API 1.17 for Kiln's own); community plugins (not Kiln's own repositories) also need author (tools/test_plugin_catalog.py, docs/plugins.md). os_line and serial: printers fetch a newer signed copy for their os_line without an OS update (UPDATE_PLUGIN_CATALOG, tools/catalog_publish.py, docs/plugins.md \"Plugin list updates\").",
   "os_line": "1.3",
-  "serial": 2026122002,
+  "serial": 2026122200,
   "plugins": [
     {
       "name": "notify",
@@ -40,7 +40,7 @@
       "title": "Spool inventory",
       "description": "Spools on the printer itself: microspool, a small Spoolman-compatible server with a web page on port 7912 (with the IFS, also install Spoolman)",
       "url": "https://github.com/djvalic/kiln-microspool.git",
-      "commit": "06264fdf8305c311c832d88f1a5e82510ed3725b",
+      "commit": "27f362ec46d577f7b68449824781d40fec9eb79c",
       "requires_os": "1.4",
       "devices": ["*"],
       "components": ["microspool"]
@@ -88,7 +88,7 @@
     {
       "name": "helix_print",
       "title": "HelixPrint (HelixScreen)",
-      "description": "HelixScreen's Moonraker add-on: a file the screen changes before printing keeps its own name in print status and history. Kiln's own resume, filament accounting and config editing stay in charge (those HelixPrint features are off)",
+      "description": "HelixScreen's Moonraker add-on: a file the screen changes before printing keeps its own name in print status and history. Kiln's own resume, filament accounting, config editing and 3MF handling stay in charge, so those HelixPrint features start off; use_helix_for in helix_print.cfg (next to printer.cfg) turns any of them back on",
       "url": "https://github.com/djvalic/kiln-helix-print.git",
       "commit": "d4ff3f9aad517ef7d0a9a2f4b698727c5301b823",
       "author": "Preston Brown and HelixScreen contributors (HelixPrint), djvalic (Kiln packaging)",
