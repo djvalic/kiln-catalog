@@ -1,7 +1,7 @@
 {
   "comment": "Plugins in their own repositories that this release offers (INSTALL_PLUGIN, HelixScreen Settings > Plugins) and is tested with (tools/test_plugin_repos.sh). components: Moonraker components that must load (test only). commit: every plugin is pinned (40 hex; plugin API 1.17 for Kiln's own); community plugins (not Kiln's own repositories) also need author (tools/test_plugin_catalog.py, docs/plugins.md). os_line and serial: printers fetch a newer signed copy for their os_line without an OS update (UPDATE_PLUGIN_CATALOG, tools/catalog_publish.py, docs/plugins.md \"Plugin list updates\").",
   "os_line": "1.2",
-  "serial": 2026122000,
+  "serial": 2026122300,
   "plugins": [
     {
       "name": "notify",
@@ -11,6 +11,16 @@
       "commit": "b34e3689c52b33bfa69edf33beff6ea3e126f4da",
       "requires_os": "1.3",
       "components": ["kiln_notify"]
+    },
+    {
+      "name": "report",
+      "title": "Report a problem",
+      "description": "One file with the logs, versions and settings a bug report needs, private data masked; nothing is sent, you attach it yourself (REPORT_PROBLEM, or Report a problem in Mainsail's menu)",
+      "url": "https://github.com/djvalic/kiln-report.git",
+      "commit": "7d9f910cf5808dfe524f0e08c25bb0e02f9819f9",
+      "author": "djvalic (Kiln OS)",
+      "requires_os": "1.9",
+      "components": ["report_problem"]
     },
     {
       "name": "timelapse",
