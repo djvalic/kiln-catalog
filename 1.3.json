@@ -1,7 +1,7 @@
 {
   "comment": "Plugins in their own repositories that this release offers (INSTALL_PLUGIN, HelixScreen Settings > Plugins) and is tested with (tools/test_plugin_repos.sh). components: Moonraker components that must load (test only). commit: every plugin is pinned (40 hex; plugin API 1.17 for Kiln's own); community plugins (not Kiln's own repositories) also need author (tools/test_plugin_catalog.py, docs/plugins.md). os_line and serial: printers fetch a newer signed copy for their os_line without an OS update (UPDATE_PLUGIN_CATALOG, tools/catalog_publish.py, docs/plugins.md \"Plugin list updates\").",
   "os_line": "1.3",
-  "serial": 2026122202,
+  "serial": 2026122300,
   "plugins": [
     {
       "name": "notify",
@@ -26,13 +26,13 @@
     },
     {
       "name": "spoolman",
-      "title": "Spoolman",
-      "description": "A Spoolman spool per IFS slot: the loaded slot's spool is the active one (needs a Spoolman server: Spool inventory below, or Spoolman on another computer)",
+      "title": "Spoolman for the IFS",
+      "description": "A Spoolman spool per IFS slot: the loaded slot's spool is the active one. For printers with a Flashforge IFS; Spoolman itself works without it. Needs a Spoolman server: Spool inventory below, or Spoolman on another computer",
       "url": "https://github.com/djvalic/kiln-spoolman.git",
       "commit": "7ca4caabdd9a4405dcf31b450dd55eadf4408e94",
       "requires_os": "1.3",
       "devices": ["*"],
-      "hardware": ["filament.lanes"],
+      "hardware": ["filament.ifs"],
       "components": ["spoolman_slots"]
     },
     {
